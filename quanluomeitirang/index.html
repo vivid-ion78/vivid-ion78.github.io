@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全裸美体_自然美体护理理念_全裸美体美学馆</title>
+<meta name="description" content="全裸美体美学馆专注自然美体与身体护理，提供全裸美体理念解析、身体线条美学、护肤流程与预约服务，让身体回归自在舒展的状态。">
+<meta name="keywords" content="全裸美体,美体护理,身体美学,自然美体,美体馆">
+<meta property="og:title" content="全裸美体_自然美体护理理念_全裸美体美学馆">
+<meta property="og:description" content="全裸美体美学馆以自然、自在、尊重为核心理念，专注身体护理与美体咨询。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3c6e62;
+  --brand-deep:#28514a;
+  --brand-soft:#cfe3dc;
+  --accent:#d9a25f;
+  --ink:#1d2b28;
+  --ink-soft:#4b625d;
+  --line:#dfe8e5;
+  --bg:#f7fbfa;
+  --bg-alt:#eef5f3;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,43,40,.08);
+  --shadow-lg:0 18px 48px rgba(29,43,40,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+button{font:inherit;cursor:pointer;}
+
+.container{
+  width:min(1180px,92vw);
+  margin-inline:auto;
+}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-soft));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;color:var(--brand-deep);font-size:1.15rem;
+}
+.main-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;}
+.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.nav-cta{
+  background:var(--brand);color:#fff !important;font-weight:600;
+  padding:.5rem 1.05rem !important;
+}
+.nav-cta:hover{background:var(--brand-deep);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  background:radial-gradient(circle at 82% 18%,rgba(207,227,220,.9),transparent 55%),
+             radial-gradient(circle at 8% 88%,rgba(217,162,95,.16),transparent 50%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);
+  align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--white);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .9rem;
+  font-size:.82rem;color:var(--brand-deep);letter-spacing:.04em;
+  box-shadow:var(--shadow);
+}
+.hero-tag .dot{width:.45rem;height:.45rem;border-radius:50%;background:var(--accent);}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);
+  line-height:1.28;margin:1rem 0 .35rem;letter-spacing:.02em;color:var(--brand-deep);
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero-sub{
+  font-size:clamp(.95rem,1.6vw,1.08rem);
+  color:var(--ink-soft);max-width:38em;margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(60,110,98,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-stats{
+  display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2.2rem;flex-wrap:wrap;
+}
+.hero-stats div{min-width:5.5rem;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:.02em;}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3.4;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;
+  background:var(--white);border-radius:14px;padding:.75rem 1rem;
+  box-shadow:var(--shadow-lg);font-size:.8rem;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.6rem;max-width:14rem;
+}
+.hero-badge b{font-size:1.1rem;color:var(--brand);}
+
+/* ===== Section shell ===== */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+.section-alt{background:var(--bg-alt);}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.section-head .eyebrow{
+  font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;display:block;margin-bottom:.4rem;
+}
+h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.35;margin:0 0 .6rem;
+  color:var(--brand-deep);letter-spacing:.01em;
+}
+h3{font-size:1.1rem;margin:0 0 .5rem;color:var(--brand-deep);}
+.section-head p{margin:0;color:var(--ink-soft);}
+
+/* ===== 理念 cards ===== */
+.idea-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem;
+}
+.idea-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.idea-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft);}
+.idea-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.1rem;
+  margin-bottom:.9rem;
+}
+.idea-card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* ===== 护理流程 ===== */
+.flow{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));counter-reset:step;}
+.flow-item{
+  position:relative;background:var(--white);border-radius:var(--radius);
+  border:1px solid var(--line);padding:1.7rem 1.3rem 1.4rem;
+  transition:border-color .25s,transform .25s;
+}
+.flow-item:hover{border-color:var(--brand);transform:translateY(-4px);}
+.flow-item::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-.85rem;left:1.3rem;
+  background:var(--brand);color:#fff;font-size:.78rem;font-weight:700;
+  padding:.18rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.flow-item h3{margin-top:.3rem;}
+.flow-item p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* ===== 筛选 + 文章 ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;}
+.filter-btn{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.87rem;color:var(--ink-soft);
+  transition:all .22s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-wrap{margin-left:auto;display:flex;gap:.5rem;align-items:center;}
+.search-wrap input{
+  font:inherit;font-size:.9rem;padding:.55rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);color:var(--ink);
+  width:min(15rem,55vw);transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(60,110,98,.16);}
+.article-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.2rem;
+}
+.article-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;
+}
+.article-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.article-card.hidden{display:none;}
+.article-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;}
+.article-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.article-card:hover .article-thumb img{transform:scale(1.06);}
+.article-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tag-pill{
+  align-self:flex-start;font-size:.74rem;letter-spacing:.08em;
+  background:var(--bg-alt);color:var(--brand-deep);border-radius:999px;
+  padding:.15rem .68rem;font-weight:600;
+}
+.article-body h3{font-size:1.04rem;margin:0;}
+.article-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  font-size:.8rem;color:var(--ink-soft);
+}
+.like-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;}
+.like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.save-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;color:var(--ink-soft);transition:all .2s;
+}
+.save-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);font-size:.92rem;
+  padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:var(--white);
+}
+.empty-tip.show{display:block;}
+
+/* ===== 顾问 / 团队 ===== */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.1rem;}
+.team-card{
+  background:var(--white);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .28s,border-color .28s;
+}
+.team-card:hover{transform:translateY(-5px);border-color:var(--brand-soft);}
+.team-card img{
+  width:6.4rem;height:6.4rem;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid var(--brand-soft);
+}
+.team-card h3{font-size:1rem;margin-bottom:.15rem;}
+.team-role{font-size:.8rem;color:var(--accent);font-weight:600;display:block;margin-bottom:.5rem;}
+.team-card p{margin:0;font-size:.87rem;color:var(--ink-soft);}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:52rem;margin-inline:auto;display:grid;gap:.75rem;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;transition:border-color .25s;
+}
+.faq-item[open]{border-color:var(--brand-soft);}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.2rem;font-weight:600;
+  color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-size:.98rem;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";color:var(--brand);font-size:1.15rem;font-weight:700;
+  transition:transform .25s;flex:none;
+}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-item summary:focus-visible{outline:2px solid var(--brand);outline-offset:-4px;}
+.faq-answer{padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* ===== CTA ===== */
+.cta-band{
+  background:linear-gradient(140deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;
+  margin-block:1rem;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem;}
+.cta-band p{color:rgba(255,255,255,.86);margin:0 0 1.2rem;font-size:.95rem;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta-band .btn-primary:hover{background:var(--brand-soft);}
+.cta-panel{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.4rem;
+}
+.cta-panel h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.cta-panel ul{display:grid;gap:.55rem;font-size:.9rem;color:rgba(255,255,255,.9);}
+.cta-panel li::before{content:"✓";margin-right:.5rem;color:var(--accent);font-weight:700;}
+
+/* ===== Footer ===== */
+footer{
+  background:#16211f;color:#c7d6d2;padding:clamp(2.4rem,5vw,3.4rem) 0 1.6rem;
+  margin-top:1.5rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;
+  padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+footer p{font-size:.88rem;margin:0 0 .8rem;color:#9fb3ae;}
+footer li{margin-bottom:.45rem;font-size:.88rem;}
+footer a{color:#c7d6d2;transition:color .2s;}
+footer a:hover{color:var(--accent);}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  padding-top:1.2rem;font-size:.8rem;color:#8ea39e;
+}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;
+  transform:translateY(10px);transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-deep);}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;
+  transition:all .3s;z-index:200;white-space:nowrap;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ===== 弹窗 ===== */
+.modal{
+  position:fixed;inset:0;z-index:300;display:grid;place-items:center;
+  background:rgba(22,33,31,.55);padding:1.2rem;
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal.show{opacity:1;visibility:visible;}
+.modal-box{
+  background:var(--white);border-radius:20px;max-width:30rem;width:100%;
+  padding:1.7rem;box-shadow:var(--shadow-lg);transform:translateY(14px);
+  transition:transform .28s;max-height:86vh;overflow:auto;
+}
+.modal.show .modal-box{transform:translateY(0);}
+.modal-box h3{margin-bottom:.6rem;}
+.modal-box p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal-close{
+  float:right;background:transparent;border:none;font-size:1.3rem;
+  color:var(--ink-soft);line-height:1;padding:.2rem .4rem;border-radius:8px;
+}
+.modal-close:hover{background:var(--bg-alt);color:var(--brand-deep);}
+.form-field{margin-bottom:.85rem;}
+.form-field label{display:block;font-size:.85rem;margin-bottom:.3rem;color:var(--brand-deep);font-weight:600;}
+.form-field input,.form-field textarea{
+  width:100%;font:inherit;font-size:.9rem;padding:.6rem .85rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);
+}
+.form-field input:focus,.form-field textarea:focus{
+  outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(60,110,98,.14);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap;}
+
+/* ===== Responsive ===== */
+@media (max-width:1023px){
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:767px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:24rem;}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;}
+  .main-nav a{display:block;padding:.65rem .9rem;border-radius:10px;}
+  .nav-cta{text-align:center;margin-top:.3rem;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .hero-badge{left:.6rem;}
+  .hero-stats{gap:1.2rem;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="全裸美体 首页">
+      <span class="logo-mark" aria-hidden="true">美</span>
+      全裸美体
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#idea">护理理念</a></li>
+        <li><a href="#flow">服务流程</a></li>
+        <li><a href="#notes">美学笔记</a></li>
+        <li><a href="#team">顾问团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#book" class="nav-cta">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><span class="dot" aria-hidden="true"></span>自然 · 自在 · 尊重身体</span>
+        <h1>全裸美体：让身体回归<em>舒展自在</em>的本真状态</h1>
+        <p class="hero-sub">全裸美体美学馆以自然美体护理理念为核心，从身体线条、肌肤质感、呼吸节奏与日常习惯四个维度出发，为每一位来访者提供温和、私密、专业的全裸美体咨询与身体护理体验。我们相信，美体不是追求某种模板，而是让身体被真正看见、被温柔对待。</p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-primary">预约一对一咨询</a>
+          <a href="#notes" class="btn btn-ghost">阅读美体笔记</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>身体护理经验</span></div>
+          <div><strong>8,600+</strong><span>累计服务人次</span></div>
+          <div><strong>4.9 分</strong><span>来访者满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70" alt="全裸美体美学馆的护理空间，柔和的自然光与干净整洁的身体护理床" width="900" height="760" loading="eager">
+        <figcaption class="hero-badge"><b>私密</b>独立护理间，一对一专属服务</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 理念 -->
+  <section id="idea" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Philosophy</span>
+        <h2>全裸美体的核心理念：从接纳开始的身体美学</h2>
+        <p>全裸美体并非单一的外观工程，而是一套关于身体认知、肌肤养护与生活节奏的完整方法。我们把它拆解为四个彼此支撑的原则，让护理有方向、有节制、有温度。</p>
+      </div>
+      <div class="idea-grid">
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">◎</div>
+          <h3>自然第一</h3>
+          <p>尊重身体的原始节律，不制造焦虑，不夸大效果。全裸美体护理以温和手法与基础护肤为主，让肌肤在自然状态下恢复弹润与光泽。</p>
+        </article>
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">◇</div>
+          <h3>私密安心</h3>
+          <p>独立空间、专人对接、资料加密，从进门到离店均保持安静克制的氛围，让身体在被尊重的环境中得到放松。</p>
+        </article>
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">△</div>
+          <h3>循序渐进</h3>
+          <p>美体是一个长期过程。我们为每位来访者建立身体档案，按周记录线条、肤质与状态变化，用可量化的小进步替代激进手段。</p>
+        </article>
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">◎</div>
+          <h3>身心同调</h3>
+          <p>呼吸、姿态与情绪都会写在身体上。全裸美体服务同时关注体态舒展与情绪舒缓，让护理从表层延伸到日常习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Service Flow</span>
+        <h2>一次完整的美体体验包含哪些环节</h2>
+        <p>从初次沟通到后续跟进，我们坚持流程透明，每个环节都可以在开始前详细了解。全裸美体护理的节奏由来访者主导，任何不适都可以随时叫停。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <h3>身体咨询</h3>
+          <p>顾问先用 20 至 30 分钟了解你的作息、饮食、既往护理经历与身体关注点，确认今天真正想解决的问题。</p>
+        </div>
+        <div class="flow-item">
+          <h3>状态评估</h3>
+          <p>通过视诊与触诊记录肌肤弹性质感、局部循环与体态分布，形成一份可对比的身体档案，作为后续护理的依据。</p>
+        </div>
+        <div class="flow-item">
+          <h3>方案确认</h3>
+          <p>针对评估结果给出组合建议，说明每个步骤的作用与预期感受，所需时长、费用与注意事项全部提前讲清。</p>
+        </div>
+        <div class="flow-item">
+          <h3>护理实施</h3>
+          <p>在独立护理间完成清洁、滋养、手法舒解与放松环节，全程保持适宜温度与安静环境，随时确认你的舒适度。</p>
+        </div>
+        <div class="flow-item">
+          <h3>居家建议</h3>
+          <p>离店前提供简短可行的日常护理清单，包括保湿节奏、饮水安排与建议的活动方式，让护理效果延续到生活里。</p>
+        </div>
+        <div class="flow-item">
+          <h3>回访跟进</h3>
+          <p>三到七天内由同一顾问回访，记录身体感受与肤质变化，必要时微调下一次护理方案，形成持续跟踪。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 美学笔记 -->
+  <section id="notes" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Body Journal</span>
+        <h2>全裸美体美学笔记：护理知识与日常观察</h2>
+        <p>由团队顾问长期整理的实践笔记，涵盖身体线条、肌肤护理、体态习惯与季节变化等主题。可切换分类查看，也可直接输入关键词筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按主题筛选">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="line">身体线条</button>
+          <button class="filter-btn" data-filter="skin">肌肤护理</button>
+          <button class="filter-btn" data-filter="habit">体态习惯</button>
+          <button class="filter-btn" data-filter="season">四季养护</button>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索笔记关键词…" aria-label="搜索美学笔记">
+        </div>
+      </div>
+
+      <div class="article-grid" id="articleGrid">
+
+        <article class="article-card" data-cat="line" data-keywords="线条 体态 轮廓 美体">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=640&q=70" alt="放松状态下的身体线条舒展场景，体现全裸美体的自然曲线护理概念" loading="lazy" width="640" height="400">
+          </div>
+          <div class="article-body">
+            <span class="tag-pill">身体线条</span>
+            <h3>身体线条不是减出来的，是舒展出来的</h3>
+            <p>很多人把线条窄化为体积变化，其实轮廓的清晰度更多取决于肌肉的柔韧度与身体的放松程度。持续的温和手法与规律活动，比短期强度训练更容易被身体长期接受。</p>
+            <div class="card-meta">
+              <span>2026-11-18</span>
+              <span>
+                <button class="like-btn" data-count="126">♥ <span>126</span></button>
+                <button class="save-btn">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="skin" data-keywords="肌肤 保湿 屏障 护理">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=640&q=70" alt="身体肌理与植物性护理产品的特写，对应全裸美体肌肤屏障养护主题" loading="lazy" width="640" height="400">
+          </div>
+          <div class="article-body">
+            <span class="tag-pill">肌肤护理</span>
+            <h3>身体屏障养护：为什么洗澡后三分钟最重要</h3>
+            <p>清洁之后角质层含水量处于高位，及时补充保湿成分可以更有效地锁住水分。我们建议用手掌温度带动产品延展，减少摩擦对屏障的二次刺激。</p>
+            <div class="card-meta">
+              <span>2026-11-06</span>
+              <span>
+                <button class="like-btn" data-count="98">♥ <span>98</span></button>
+                <button class="save-btn">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="habit" data-keywords="体态 呼吸 习惯 舒展">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=640&q=70" alt="面向窗户进行呼吸练习的身体姿态，展示全裸美体强调的体态习惯调整" loading="lazy" width="640" height="400">
+          </div>
+          <div class="article-body">
+            <span class="tag-pill">体态习惯</span>
+            <h3>每天十分钟呼吸练习，身体会给出回应</h3>
+            <p>浅呼吸让肩颈持续紧张，深长呼吸则能带动胸廓与肋骨活动。把呼吸练习固定在起床后或睡前，是成本最低、回报最稳定的体态养护方式。</p>
+            <div class="card-meta">
+              <span>2026-10-27</span>
+              <span>
+                <button class="like-btn" data-count="143">♥ <span>143</span></button>
+                <button class="save-btn">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="season" data-keywords="冬季 干燥 季节 养护">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=640&q=70" alt="冬季暖光下的身体护理场景，呈现全裸美体四季养护中的干燥应对方式" loading="lazy" width="640" height="400">
+          </div>
+          <div class="article-body">
+            <span class="tag-pill">四季养护</span>
+            <h3>冬季身体干燥的三段式应对思路</h3>
+            <p>干燥并非单一缺水，而是油脂与水分同时流失。我们通常建议调低水温、缩短清洁时间、增加油脂类产品的使用比例，让冬季护理更贴合季节特征。</p>
+            <div class="card-meta">
+              <span>2026-10-12</span>
+              <span>
+                <button class="like-btn" data-count="77">♥ <span>77</span></button>
+                <button class="save-btn">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="line" data-keywords="轮廓 水肿 循环 线条">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=640&q=70" alt="舒缓手法的身体护理特写，对应全裸美体改善身体循环与轮廓的护理环节" loading="lazy" width="640" height="400">
+          </div>
+          <div class="article-body">
+            <span class="tag-pill">身体线条</span>
+            <h3>轮廓模糊常与循环有关，而非仅仅是脂肪</h3>
+            <p>久坐人群常见的下肢酸胀、轮廓不清晰，多与循环迟缓和体液滞留相关。温和的向心手法配合适度活动，往往比高强度刺激更能带来可感知的改变。</p>
+            <div class="card-meta">
+              <span>2026-09-29</span>
+              <span>
+                <button class="like-btn" data-count="112">♥ <span>112</span></button>
+                <button class="save-btn">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="skin" data-keywords="去角质 温和 清洁 频次">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=640&q=70" alt="洁净护理台面上的身体护理器具，体现全裸美体对温和清洁频次的重视" loading="lazy" width="640" height="400">
+          </div>
+          <div class="article-body">
+            <span class="tag-pill">肌肤护理</span>
+            <h3>频率比力度更重要：温和清洁的节奏感</h3>
+            <p>身体护理中的清洁环节最容易被做得过猛。控制频次、选择温和成分、避免干摩擦，是维持肌肤稳定状态的三条基本原则，也是我们反复强调的日常功课。</p>
+            <div class="card-meta">
+              <span>2026-09-15</span>
+              <span>
+                <button class="like-btn" data-count="64">♥ <span>64</span></button>
+                <button class="save-btn">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的美学笔记，换个关键词试试，或切换回「全部」查看。</p>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section id="team">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Specialists</span>
+        <h2>顾问团队：把专业放在看不见的细节里</h2>
+        <p>团队由身体护理顾问、体态指导师与肌肤养护顾问组成，平均从业年限超过八年。每位成员都需要经过内部评审才有独立接待资格，并定期接受手法与沟通双线考核。</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" alt="全裸美体美学馆首席护理顾问林之仪的肖像照" loading="lazy" width="200" height="200">
+          <h3>林之仪</h3>
+          <span class="team-role">首席护理顾问</span>
+          <p>专注身体手法与线条管理，擅长为久坐人群设计循序渐进的护理节奏。</p>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="全裸美体美学馆肌肤养护顾问苏禾的肖像照" loading="lazy" width="200" height="200">
+          <h3>苏禾</h3>
+          <span class="team-role">肌肤养护顾问</span>
+          <p>关注身体屏障与季节变化，为敏感肌来访者提供低刺激的日常方案。</p>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=200&q=70" alt="全裸美体美学馆体态指导师陈予安的肖像照" loading="lazy" width="200" height="200">
+          <h3>陈予安</h3>
+          <span class="team-role">体态指导师</span>
+          <p>以呼吸与姿态训练为核心，帮助来访者把护理效果延续到日常生活之中。</p>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=70" alt="全裸美体美学馆咨询接待负责人何念的肖像照" loading="lazy" width="200" height="200">
+          <h3>何念</h3>
+          <span class="team-role">咨询接待负责人</span>
+          <p>负责首次沟通与流程说明，确保每位来访者在开始前了解全部细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于全裸美体，来访者最常问的六个问题</h2>
+        <p>点击展开查看回答。若仍有疑问，可在预约时由顾问详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>全裸美体护理与普通身体护理有什么不同？</summary>
+          <div class="faq-answer">区别在于评估深度与服务节奏。全裸美体理念强调先建立完整的身体档案，再进行温和、分阶段的护理，并在离店后持续跟进，而非一次性完成高强度项目。</div>
+        </details>
+        <details class="faq-item">
+          <summary>护理过程中的私密性如何保障？</summary>
+          <div class="faq-answer">每位来访者使用独立护理间，服务期间不安排他人进入。顾问会提前说明操作范围，并按你的意愿调整遮挡与沟通方式，任何环节都可以随时暂停。</div>
+        </details>
+        <details class="faq-item">
+          <summary>敏感肌肤可以接受美体护理吗？</summary>
+          <div class="faq-answer">可以，但需要先做评估。我们会在护理前确认近期肌肤状态与过往反应，优先选择成分简单的产品，并降低清洁与摩擦强度，必要时改为局部护理。</div>
+        </details>
+        <details class="faq-item">
+          <summary>一次护理大约需要多长时间？</summary>
+          <div class="faq-answer">首次体验包含咨询与评估，整体约 90 至 120 分钟；后续常规护理通常为 60 至 80 分钟。具体时长会在方案确认时逐项说明。</div>
+        </details>
+        <details class="faq-item">
+          <summary>需要提前多久预约？</summary>
+          <div class="faq-answer">工作日一般提前一至两天即可，周末与节假日建议提前三至五天。我们每日限制接待人数，以保证每位来访者有充足的服务时间。</div>
+        </details>
+        <details class="faq-item">
+          <summary>护理后需要注意什么？</summary>
+          <div class="faq-answer">当天避免高温环境与剧烈清洁，保持正常饮水与充足睡眠。若出现暂时性潮红属常见现象，通常数小时内自行缓解，如有不适可联系顾问跟进。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="book">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>预约一次属于自己的身体时间</h2>
+          <p>无论你是第一次接触全裸美体，还是希望重新梳理既有护理计划，我们都建议先从一次完整咨询开始。顾问会根据你的时间与状态安排合适节奏。</p>
+          <button class="btn btn-primary" id="openBook">填写预约信息</button>
+        </div>
+        <div class="cta-panel">
+          <h3>到店前你需要知道</h3>
+          <ul>
+            <li>每日限量接待，需提前预约</li>
+            <li>首次到店含完整身体评估</li>
+            <li>独立护理间与专人对接</li>
+            <li>可随时中止，费用按实际环节结算</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>全裸美体</h4>
+        <p>以自然、自在、尊重为核心理念的身体护理空间，专注全裸美体理念下的身体线条、肌肤质感与体态习惯养护。</p>
+        <p>营业时间：每日 10:00 — 20:00</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <ul>
+          <li><a href="#idea">护理理念</a></li>
+          <li><a href="#flow">服务流程</a></li>
+          <li><a href="#notes">美学笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>团队</h4>
+        <ul>
+          <li><a href="#team">护理顾问</a></li>
+          <li><a href="#team">肌肤养护顾问</a></li>
+          <li><a href="#team">体态指导师</a></li>
+          <li><a href="#team">咨询接待</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>预约方式：到店咨询 / 在线预约</li>
+          <li>服务区域：城市中心区</li>
+          <li>咨询时间：10:00 — 20:00</li>
+          <li><a href="#book">立即预约体验</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 全裸美体美学馆 · 保留所有权利</span>
+      <span>全裸美体护理建议因人而异，请以顾问面诊结果为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bookTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeBook" aria-label="关闭弹窗">✕</button>
+    <h3 id="bookTitle">预约咨询</h3>
+    <p>留下联系方式与希望到店的时间，顾问会尽快与你确认。所有信息仅用于本次预约沟通。</p>
+    <form id="bookForm">
+      <div class="form-field">
+        <label for="bookName">称呼</label>
+        <input type="text" id="bookName" name="name" placeholder="请输入您的称呼" required>
+      </div>
+      <div class="form-field">
+        <label for="bookPhone">联系方式</label>
+        <input type="tel" id="bookPhone" name="phone" placeholder="手机号或常用联系方式" required>
+      </div>
+      <div class="form-field">
+        <label for="bookNote">想了解的内容</label>
+        <textarea id="bookNote" rows="3" placeholder="例如：身体线条、肌肤养护、体态调整等"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancelBook">稍后再说</button>
+        <button type="submit" class="btn btn-primary">提交预约</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "全裸美体美学馆",
+  "description": "全裸美体美学馆专注自然美体与身体护理，提供全裸美体理念解析、身体线条美学、肌肤护理流程与预约服务。",
+  "slogan": "自然、自在、尊重身体",
+  "openingHours": "Mo-Su 10:00-20:00",
+  "priceRange": "$$",
+  "areaServed": "城市中心区",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "860"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "全裸美体咨询与评估"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "身体线条护理"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "肌肤屏障养护"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 767){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.article-card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(catOk && kwOk){
+        card.classList.remove('hidden');
+        visible++;
+      }else{
+        card.classList.add('hidden');
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countSpan = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      if(btn.classList.contains('liked')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+        showToast('已取消点赞');
+      }else{
+        n = n + 1;
+        btn.classList.add('liked');
+        showToast('感谢你的点赞');
+      }
+      btn.dataset.count = n;
+      countSpan.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 预约弹窗 */
+  var bookModal = document.getElementById('bookModal');
+  var openBook = document.getElementById('openBook');
+  var closeBook = document.getElementById('closeBook');
+  var cancelBook = document.getElementById('cancelBook');
+  var bookForm = document.getElementById('bookForm');
+
+  function openModal(){
+    bookModal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var first = document.getElementById('bookName');
+    if(first){ setTimeout(function(){ first.focus(); }, 200); }
+  }
+  function closeModal(){
+    bookModal.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  openBook.addEventListener('click', openModal);
+  closeBook.addEventListener('click', closeModal);
+  cancelBook.addEventListener('click', closeModal);
+  bookModal.addEventListener('click', function(e){
+    if(e.target === bookModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && bookModal.classList.contains('show')) closeModal();
+  });
+  bookForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('预约信息已提交，顾问将尽快与你联系');
+    bookForm.reset();
+  });
+})();
+</script>
+</body>
+</html>
