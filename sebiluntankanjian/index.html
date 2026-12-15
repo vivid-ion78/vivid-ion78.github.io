@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色碧论坛_色碧论坛官网_色碧论坛社区交流中心</title>
+<meta name="description" content="色碧论坛是聚焦影像美学与内容创作的兴趣社区，提供色碧论坛官网资讯、板块讨论、创作者访谈与活动日历，欢迎加入交流。">
+<meta name="keywords" content="色碧论坛,色碧论坛官网,色碧论坛社区,影像美学社区">
+<meta name="author" content="色碧论坛">
+<meta property="og:title" content="色碧论坛_色碧论坛官网_色碧论坛社区交流中心">
+<meta property="og:description" content="色碧论坛：影像美学与内容创作兴趣社区，聚合资讯、讨论、访谈与活动。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.sebi-forum.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "色碧论坛",
+  "alternateName": "色碧论坛官网",
+  "url": "https://www.sebi-forum.example/",
+  "description": "色碧论坛是聚焦影像美学与内容创作的兴趣社区。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.sebi-forum.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "色碧论坛",
+  "url": "https://www.sebi-forum.example/",
+  "foundingDate": "2019-06-18",
+  "slogan": "看见色彩，记录生活",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "社区服务",
+    "email": "hello@sebi-forum.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f7a8c;
+  --brand-deep:#12525f;
+  --brand-soft:#dceef1;
+  --accent:#e2734a;
+  --accent-soft:#fbe6dd;
+  --ink:#1b2733;
+  --ink-2:#41525f;
+  --line:#d7e0e6;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,52,64,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--brand-soft);color:var(--brand-deep);}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.08em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{
+  width:.7em;height:.7em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-list{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-list a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+}
+.search-box input{
+  width:13rem;max-width:52vw;padding:.45rem .7rem;border:1px solid var(--line);
+  border-radius:9px;font-size:.9rem;background:#fdfefe;color:var(--ink);
+}
+.search-box button{
+  background:var(--accent);color:#fff;border:0;border-radius:9px;
+  padding:.45rem .85rem;font-size:.9rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:#c95f39;}
+.search-note{
+  width:100%;font-size:.85rem;color:var(--accent);margin:.1rem 0 0;display:none;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#12525f 0%,#1f7a8c 55%,#3aa0ab 100%);
+  color:#eef8fa;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-6vw;top:-6vw;width:34vw;height:34vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(226,115,74,.45),rgba(226,115,74,0) 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 .8rem;font-weight:800;
+}
+.hero h1 span{color:#ffd9c7;}
+.hero p{font-size:1rem;color:#d8eef2;max-width:38rem;margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.65rem 1.25rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(226,115,74,.35);}
+.btn-primary:hover{background:#c95f39;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none;color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card p{font-size:.88rem;color:#e6f4f6;margin:.7rem 0 0;}
+
+/* Sections */
+section{padding:3rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.6rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-deep);font-weight:800;
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+  font-weight:700;margin-bottom:.4rem;
+}
+
+/* Intro */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.intro-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.intro-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,52,64,.14);border-color:var(--brand);}
+.intro-card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep);}
+.intro-card p{margin:0;font-size:.93rem;color:var(--ink-2);}
+.intro-card .num{
+  font-size:1.6rem;font-weight:800;color:var(--accent);line-height:1;
+}
+
+/* Filters + cards */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active,.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,52,64,.15);}
+.card-thumb{position:relative;overflow:hidden;}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,82,95,.9);color:#fff;
+  font-size:.74rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin:0 0 .45rem;font-size:1.05rem;color:var(--brand-deep);line-height:1.45;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-meta{
+  display:flex;align-items:center;gap:.6rem;margin-top:.9rem;flex-wrap:wrap;
+  font-size:.82rem;color:#7c8d99;
+}
+.card-actions{display:flex;gap:.4rem;margin-top:.8rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b3522c;font-weight:600;}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+
+.empty-note{
+  display:none;padding:1rem;text-align:center;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Interview */
+.interview{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.interview-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;}
+.quote{
+  background:linear-gradient(135deg,var(--brand-soft),#eef7f9);
+  border-left:5px solid var(--brand);border-radius:12px;padding:1.3rem 1.4rem;
+}
+.quote p{margin:0 0 .8rem;font-size:1rem;color:var(--ink);}
+.quote .who{font-size:.9rem;color:var(--brand-deep);font-weight:700;}
+.interview-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;}
+.interview-list li{
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem;
+  font-size:.93rem;color:var(--ink-2);
+}
+.interview-list strong{color:var(--brand-deep);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .icon{color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.15rem 1.1rem;font-size:.93rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{display:block;}
+
+/* Activity / facts */
+.activity-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:start;}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  display:grid;grid-template-columns:7rem 1fr;gap:.8rem;align-items:start;
+  transition:border-color .2s,transform .2s;
+}
+.timeline li:hover{border-color:var(--brand);transform:translateX(3px);}
+.timeline time{font-weight:700;color:var(--accent);font-size:.88rem;}
+.timeline span{font-size:.92rem;color:var(--ink-2);}
+.side-panel{
+  background:linear-gradient(160deg,var(--brand-deep),var(--brand));
+  color:#e8f5f7;border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);
+}
+.side-panel h3{margin:0 0 .6rem;color:#fff;font-size:1.1rem;}
+.side-panel p{margin:0 0 .9rem;font-size:.92rem;color:#d3ebef;}
+.side-actions{display:flex;flex-direction:column;gap:.55rem;}
+.side-panel a,.side-panel button{
+  display:block;width:100%;text-align:center;border-radius:10px;padding:.55rem .8rem;
+  font-size:.88rem;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);
+  color:#fff;cursor:pointer;transition:background .2s;
+}
+.side-panel a:hover,.side-panel button:hover{background:rgba(255,255,255,.26);text-decoration:none;color:#fff;}
+
+/* Comments */
+.comments{max-width:52rem;display:grid;gap:.9rem;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;
+  display:flex;gap:.85rem;align-items:flex-start;
+}
+.avatar{
+  width:2.6rem;height:2.6rem;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-weight:700;display:grid;place-items:center;font-size:.95rem;
+}
+.comment-main{flex:1;min-width:0;}
+.comment-main .name{font-weight:700;font-size:.92rem;color:var(--brand-deep);}
+.comment-main p{margin:.25rem 0 .5rem;font-size:.92rem;color:var(--ink-2);}
+.comment-tools{display:flex;gap:.45rem;flex-wrap:wrap;}
+
+/* Footer */
+.site-footer{
+  background:#14323b;color:#b7cfd6;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;letter-spacing:.04em;}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;line-height:1.8;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#cfe4e9;}
+.site-footer a:hover{color:#fff;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#8fb0ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,82,95,.3);display:none;z-index:60;
+  transition:background .2s,transform .2s;
+}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+.to-top.show{display:grid;place-items:center;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#14323b;color:#f0fbfd;font-size:.88rem;padding:.6rem 1.1rem;border-radius:10px;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,40,50,.55);display:none;place-items:center;
+  padding:1rem;z-index:90;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;padding:1.5rem;
+  box-shadow:0 24px 50px rgba(12,35,45,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.15rem;}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:0 0 .8rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;
+  font-family:inherit;font-size:.93rem;margin-bottom:.7rem;color:var(--ink);
+}
+.modal textarea{min-height:5.5rem;resize:vertical;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+.modal .btn-ghost{background:#f2f6f8;color:var(--ink-2);border:1px solid var(--line);}
+.modal .btn-ghost:hover{background:#e9f0f3;color:var(--ink);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .intro-grid,.card-grid{grid-template-columns:repeat(2,1fr);}
+  .interview-grid,.activity-grid,.footer-grid{grid-template-columns:1fr;gap:1.2rem;}
+  .search-box input{width:11rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    display:none;width:100%;flex-direction:column;background:#fff;
+    border:1px solid var(--line);border-radius:12px;padding:.5rem;margin-top:.5rem;
+  }
+  .nav-list.open{display:flex;}
+  .search-box{margin-left:0;width:100%;order:5;}
+  .search-box input{width:100%;max-width:none;}
+  .intro-grid,.card-grid{grid-template-columns:1fr;}
+  .timeline li{grid-template-columns:1fr;gap:.3rem;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  section{padding:2.2rem 0;}
+  .to-top{right:.8rem;bottom:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="色碧论坛首页"><span class="dot" aria-hidden="true"></span>色碧论坛</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于色碧论坛</a></li>
+        <li><a href="#boards">热门板块</a></li>
+        <li><a href="#interviews">创作者访谈</a></li>
+        <li><a href="#schedule">活动日历</a></li>
+        <li><a href="#talks">讨论与问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label class="sr-only" for="siteSearch" hidden>搜索色碧论坛内容</label>
+      <input id="siteSearch" type="search" placeholder="搜索板块、访谈或活动" autocomplete="off">
+      <button id="searchBtn" type="button">搜索</button>
+      <p class="search-note" id="searchNote"></p>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>色碧论坛 · <span>看见色彩，记录生活</span></h1>
+        <p>色碧论坛是一个以影像美学、日常记录与内容创作为核心的兴趣社区。这里没有喧嚣的排行榜，只有认真分享的帖子、能反复练习的教程，以及愿意把经验讲清楚的创作者。从城市扫街到室内人像，从色彩管理到后期流程，色碧论坛希望把零散的经验沉淀为可以被人反复查阅的资料。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#boards">浏览热门板块</a>
+          <a class="btn btn-ghost" href="#join">投稿与加入</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=70" alt="色碧论坛社区成员在傍晚拍摄城市色彩与光影的记录场景" loading="lazy" width="900" height="675">
+        <figcaption>
+          <p>色碧论坛每周都会整理社区成员的实拍记录，把同一题材下的不同思路摆在一起对照，让讨论落在具体的画面与参数上。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2>色碧论坛是什么样的社区</h2>
+        <p>色碧论坛自创立以来，一直坚持「内容优先、讨论落地」的原则。我们相信，任何关于画面与色彩的讨论，都应该回到具体的作品、具体的拍摄条件和具体的选择理由上。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <div class="num">7</div>
+          <h3>年运营积累</h3>
+          <p>色碧论坛从最初的小型交流群逐步成长为结构清晰的社区，累计沉淀了数万条讨论、教程与经验帖，覆盖拍摄、后期、器材与展示四个主要方向。</p>
+        </article>
+        <article class="intro-card">
+          <div class="num">12</div>
+          <h3>常设板块</h3>
+          <p>板块按用途划分而非按器材划分：扫街记录、夜景与灯光、人像沟通、色彩管理、后期流程、展览与画册等，方便新成员按自己的阶段找到入口。</p>
+        </article>
+        <article class="intro-card">
+          <div class="num">36</div>
+          <h3>城市线下小组</h3>
+          <p>色碧论坛的城市小组每月组织一次主题拍摄，参与者把当天的选片带到线上讨论区，由值周编辑整理成对照帖，供后来者参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="boards">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">BOARDS</span>
+        <h2>色碧论坛热门板块</h2>
+        <p>点击标签筛选你关心的方向。每个帖子都附有拍摄条件、处理思路与讨论要点，方便读者直接跳入自己感兴趣的部分。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="板块筛选">
+        <button class="tag-btn active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" type="button" data-filter="street" aria-pressed="false">扫街记录</button>
+        <button class="tag-btn" type="button" data-filter="color" aria-pressed="false">色彩管理</button>
+        <button class="tag-btn" type="button" data-filter="workflow" aria-pressed="false">后期流程</button>
+        <button class="tag-btn" type="button" data-filter="gear" aria-pressed="false">器材选择</button>
+      </div>
+
+      <div class="card-grid" id="boardGrid">
+        <article class="card" data-cat="street" data-keywords="城市 扫街 街头 光线 色碧论坛">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="傍晚城市街角的暖色灯光与行人剪影，对应色碧论坛扫街记录板块" loading="lazy" width="800" height="500">
+            <span class="card-badge">扫街记录</span>
+          </div>
+          <div class="card-body">
+            <h3>傍晚十五分钟的街角练习</h3>
+            <p>同一路口连续拍摄七天，记录天色变化对招牌色彩的影响。帖子给出了每张照片的拍摄时刻与白平衡选择，并讨论了为什么固定机位反而让判断更清楚。</p>
+            <div class="card-meta"><span>编辑推荐</span><span>·</span><span>128 条回复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="86">点赞 86</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="color" data-keywords="色彩 校准 显示器 色碧论坛">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=800&q=70" alt="校色仪与显示器前的色彩校准工作场景，色碧论坛色彩管理板块配图" loading="lazy" width="800" height="500">
+            <span class="card-badge">色彩管理</span>
+          </div>
+          <div class="card-body">
+            <h3>从校色仪到出片：一条可复用的流程</h3>
+            <p>把显示器校准、软打样与最终输出放在同一条链路里讲清楚，重点解释为什么在不同环境光下需要重复校准，以及如何避免反复调整带来的偏色。</p>
+            <div class="card-meta"><span>教程</span><span>·</span><span>94 条回复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="73">点赞 73</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="workflow" data-keywords="后期 流程 修图 备份 色碧论坛">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="桌面上的相机与后期修图工作界面，色碧论坛后期流程板块配图" loading="lazy" width="800" height="500">
+            <span class="card-badge">后期流程</span>
+          </div>
+          <div class="card-body">
+            <h3>项目制整理：让素材在半年后还能找到</h3>
+            <p>以一次城市主题拍摄为例，说明命名规则、目录层级与备份策略如何配合。作者强调流程的价值不在于整齐，而在于任何人在接手时都能理解当时的意图。</p>
+            <div class="card-meta"><span>经验帖</span><span>·</span><span>61 条回复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="58">点赞 58</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gear" data-keywords="镜头 选择 器材 色碧论坛">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="两支不同焦段镜头并排放置的对比照片，色碧论坛器材选择板块配图" loading="lazy" width="800" height="500">
+            <span class="card-badge">器材选择</span>
+          </div>
+          <div class="card-body">
+            <h3>焦段不是风格，是表达距离的方法</h3>
+            <p>把常见的几支定焦放在同一组对象上实拍对照，讨论画面压缩感与拍摄距离的关系，并给出在室内、街头和展览三种场景下的选择建议。</p>
+            <div class="card-meta"><span>对比测试</span><span>·</span><span>152 条回复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="110">点赞 110</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-keywords="夜景 灯光 雨夜 扫街 色碧论坛">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="雨夜里被霓虹灯照亮的街道反光，对应色碧论坛夜景扫街记录" loading="lazy" width="800" height="500">
+            <span class="card-badge">扫街记录</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜反光：把杂乱光源变成结构</h3>
+            <p>作者建议先用低机位寻找积水形成的对称关系，再决定保留多少天空。整组照片控制在相近的色温范围内，让不同地点的画面放在一起时仍然协调。</p>
+            <div class="card-meta"><span>专题</span><span>·</span><span>77 条回复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="95">点赞 95</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="color" data-keywords="色彩 主题色 配图 版式 色碧论坛">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="一组按色调排列的彩色花朵特写，色碧论坛色彩搭配讨论配图" loading="lazy" width="800" height="500">
+            <span class="card-badge">色彩管理</span>
+          </div>
+          <div class="card-body">
+            <h3>先定主色，再谈风格</h3>
+            <p>讨论一组照片中主色与辅助色如何分配比例，以及在无法控制环境的情况下如何用后期把画面拉回同一叙事。文末附有社区成员的实际调整记录。</p>
+            <div class="card-meta"><span>讨论帖</span><span>·</span><span>44 条回复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="67">点赞 67</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的板块内容，试试其他关键词，例如「色彩」「扫街」「后期」。</p>
+    </div>
+  </section>
+
+  <section id="interviews" class="interview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">INTERVIEW</span>
+        <h2>色碧论坛创作者访谈</h2>
+        <p>每期访谈邀请一位长期在色碧论坛分享的成员，聊聊他们如何安排拍摄、如何处理失败的照片，以及为什么愿意把过程完整地写出来。</p>
+      </div>
+      <div class="interview-grid">
+        <div class="quote">
+          <p>「我很少删除不满意的照片，它们更像一份记录。把同一场景拍坏的几张并排放，往往比只看成功的那张更能说明问题。色碧论坛的对照帖教会我的，就是坦然展示过程。」</p>
+          <p class="who">—— 林岸，扫街记录板块常驻作者，参与色碧论坛城市小组四年</p>
+        </div>
+        <ul class="interview-list">
+          <li><strong>问：为什么坚持使用同一支镜头完成整组作品？</strong>答：限制反而让注意力集中在观察上，不用把时间花在反复更换器材。</li>
+          <li><strong>问：色碧论坛的讨论对你有实质影响吗？</strong>答：有。很多次我以为已经处理完的照片，被评论区指出色偏或裁切问题，回头再看确实更合理。</li>
+          <li><strong>问：对新成员有什么建议？</strong>答：先把一个板块的旧帖读完，再发自己的第一组作品。了解社区的讨论习惯，会让交流舒服很多。</li>
+          <li><strong>问：接下来准备做什么？</strong>答：整理一份关于阴天拍摄的长期观察，计划在色碧论坛连载。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CALENDAR</span>
+        <h2>色碧论坛近期活动与资讯</h2>
+        <p>色碧论坛的活动以线下拍摄与线上评图为主，报名信息会在活动前一周公布。以下为近期安排，具体时间以社区公告为准。</p>
+      </div>
+      <div class="activity-grid">
+        <ul class="timeline">
+          <li>
+            <time datetime="2026-12-06">12月6日</time>
+            <span><strong>冬季色彩工作坊（线上）</strong>：围绕冷调环境中的肤色控制展开，参与者可提交一组原片，由值周编辑逐一给出修改建议。</span>
+          </li>
+          <li>
+            <time datetime="2026-12-13">12月13日</time>
+            <span><strong>城市扫街小组 · 老街区主题</strong>：限三十人，拍摄时间为上午九点至十一点，午后在咖啡馆进行快速选片与讨论。</span>
+          </li>
+          <li>
+            <time datetime="2026-12-20">12月20日</time>
+            <span><strong>后期流程答疑日</strong>：集中回答关于目录管理、批量处理与输出尺寸的问题，问题可提前在讨论区留言。</span>
+          </li>
+          <li>
+            <time datetime="2026-12-27">12月27日</time>
+            <span><strong>年度作品回顾展（线上展厅）</strong>：从各板块筛选年度作品，按主题重新编排，展示完整的选择与放弃过程。</span>
+          </li>
+        </ul>
+        <aside class="side-panel" aria-label="色碧论坛社区服务">
+          <h3>社区服务说明</h3>
+          <p>新成员注册后可领取一份社区入门手册，包含板块地图、发帖规范与常见问题解答。手册由长期成员共同整理，每季度更新一次。</p>
+          <div class="side-actions">
+            <button type="button" id="openJoin">打开投稿入口</button>
+            <button type="button" id="copyLink">复制页面链接</button>
+            <button type="button" id="openReport">提交内容反馈</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="talks">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">DISCUSSION</span>
+        <h2>色碧论坛讨论与问答</h2>
+        <p>下方问题来自色碧论坛的常驻讨论区，整理自新成员提问频率最高的内容。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">色碧论坛适合什么样的成员加入？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">只要你对画面、色彩和记录有兴趣，都可以参与。色碧论坛不设器材门槛，讨论更关注观察方式与选择理由，新手提问和老手复盘同样受欢迎。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发帖有哪些基本约定？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">请尽量说明拍摄条件与后期思路，避免只放结论；引用他人作品时标注来源；不同意见可以坦率表达，但针对画面而非针对人。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">色碧论坛的内容会被整理成资料吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">会。每月由值周编辑挑选高质量讨论，汇编成专题帖并归入社区资料库，读者可按主题关键词检索。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有专业设备可以参与线下活动吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。线下小组只约定主题与时间，不限制设备。组织者会安排合适的拍摄路线，手机与相机参与者都能获得足够的拍摄时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何联系色碧论坛的工作人员？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">可通过页脚的邮箱与社区公告区留言。涉及活动报名、内容反馈与合作咨询的邮件，通常会在三个工作日内回复。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">VOICES</span>
+        <h2>成员怎么说</h2>
+        <p>以下评论展示色碧论坛成员对社区氛围的真实反馈，欢迎补充你的看法。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div class="comment-main">
+            <span class="name">陈默</span>
+            <p>在色碧论坛发第一组照片时很紧张，结果收到的都是具体建议，比如「第二张的暗部可以再提一点」，这种反馈比简单的夸赞有用得多。</p>
+            <div class="comment-tools"><button class="mini-btn like-btn" type="button" data-count="41">点赞 41</button></div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div class="comment-main">
+            <span class="name">周允</span>
+            <p>最喜欢的是色彩管理板块，里面的校色记录让我第一次意识到显示器设置对判断的影响有多大。按帖子重新整理了一遍流程，返工少了。</p>
+            <div class="comment-tools"><button class="mini-btn like-btn" type="button" data-count="36">点赞 36</button></div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <div class="comment-main">
+            <span class="name">苏见川</span>
+            <p>线下小组第一次参加就遇到雨天，本来以为拍不成，结果雨夜反光成了当天最有意思的部分。色碧论坛的活动组织很松弛，没有压力。</p>
+            <div class="comment-tools"><button class="mini-btn like-btn" type="button" data-count="52">点赞 52</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">JOIN US</span>
+        <h2>加入色碧论坛</h2>
+        <p>无论你计划长期参与还是偶尔路过，都欢迎先在讨论区读一读。如果你有完整的过程记录或成体系的经验，也欢迎通过投稿入口把内容交给编辑部整理。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <h3>新人入门</h3>
+          <p>注册后浏览社区入门手册，按自己当前关心的方向进入对应板块。建议先阅读置顶的讨论规范与检索说明，这会让后续交流顺畅很多。</p>
+        </article>
+        <article class="intro-card">
+          <h3>内容投稿</h3>
+          <p>投稿可以是教程、对比测试或拍摄记录，只要包含清楚的过程与判断依据，都值得被整理。编辑部会在收到稿件后两周内给出反馈。</p>
+        </article>
+        <article class="intro-card">
+          <h3>社区协作</h3>
+          <p>色碧论坛依靠成员自发维护板块秩序。热心成员可以申请成为值周编辑，参与专题汇编、活动组织与新人引导，工作成果会被记录在社区档案中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>色碧论坛</h3>
+        <p>色碧论坛是聚焦影像美学与内容创作的兴趣社区，长期整理拍摄记录、色彩管理与后期流程方面的讨论，欢迎所有愿意认真分享的人。</p>
+        <p>社区地址：线上社区 · 城市小组分布在多个城市<br>联系邮箱：hello@sebi-forum.example</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于色碧论坛</a></li>
+          <li><a href="#boards">热门板块</a></li>
+          <li><a href="#interviews">创作者访谈</a></li>
+          <li><a href="#schedule">活动日历</a></li>
+          <li><a href="#talks">讨论与问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区信息</h3>
+        <ul>
+          <li><a href="#join">投稿入口与规范</a></li>
+          <li><a href="#talks">新成员常见问题</a></li>
+          <li><a href="#voices">成员反馈</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 色碧论坛 · 内容仅为社区成员经验分享</span>
+      <span>色碧论坛官网 · 社区交流中心</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">填写简要信息，编辑部会据此整理内容方向。</p>
+    <form id="modalForm">
+      <label for="mName" hidden>称呼</label>
+      <input id="mName" type="text" placeholder="你的称呼" autocomplete="name">
+      <label for="mTopic" hidden>内容主题</label>
+      <input id="mTopic" type="text" placeholder="内容主题，例如：阴天色彩观察">
+      <label for="mBody" hidden>补充说明</label>
+      <textarea id="mBody" placeholder="简单说明你打算分享的内容与过程"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 返回顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 板块标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#boardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterBar.children, function(b){
+      b.classList.remove('active');
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    var f = btn.getAttribute('data-filter');
+    var visible = 0;
+    cards.forEach(function(c){
+      var show = (f === 'all') || (c.getAttribute('data-cat') === f);
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  });
+
+  /* 站内搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchNote = document.getElementById('searchNote');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyNote.style.display = 'none';
+      searchNote.style.display = 'none';
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(c){
+      var text = (c.textContent + ' ' + c.getAttribute('data-keywords')).toLowerCase();
+      var show = text.indexOf(q) !== -1;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+    searchNote.textContent = visible ? ('找到 ' + visible + ' 条相关内容') : '没有匹配内容，试试「色彩」「扫街」「后期」';
+    searchNote.style.display = 'block';
+    if(visible){
+      document.getElementById('boards').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.getAttribute('data-count'), 10) || 0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        like.textContent = '点赞 ' + base;
+      } else {
+        like.classList.add('liked');
+        like.textContent = '已赞 ' + (base + 1);
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent = '收藏';
+        toast('已取消收藏');
+      } else {
+        save.classList.add('saved');
+        save.textContent = '已收藏';
+        toast('已加入收藏');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        toast('页面链接已复制');
+      }, function(){
+        fallbackCopy(link);
+      });
+    } else {
+      fallbackCopy(link);
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('页面链接已复制');
+    }catch(err){
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  var modalMode = 'join';
+
+  function openModal(mode){
+    modalMode = mode;
+    if(mode === 'join'){
+      modalTitle.textContent = '投稿入口';
+      modalDesc.textContent = '填写简要信息，编辑部会据此整理内容方向。';
+      modalForm.style.display = '';
+    } else {
+      modalTitle.textContent = '内容反馈';
+      modalDesc.textContent = '如发现内容有误或表述不当，请告诉我们具体位置与问题。';
+      modalForm.style.display = '';
+    }
+    backdrop.classList.add('show');
+    document.getElementById('mName').focus();
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+  }
+  document.getElementById('openJoin').addEventListener('click', function(){ openModal('join'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('report'); });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('mName').value.trim();
+    var topic = document.getElementById('mTopic').value.trim();
+    if(!name || !topic){
+      toast('请填写称呼与主题');
+      return;
+    }
+    modalForm.reset();
+    closeModal();
+    toast(modalMode === 'join' ? '投稿信息已提交，感谢参与色碧论坛' : '反馈已收到，感谢你的提醒');
+  });
+})();
+</script>
+</body>
+</html>
